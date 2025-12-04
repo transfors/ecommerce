@@ -2,7 +2,7 @@ function Inicio() {
   return (
     <div className="container d-flex flex-column align-items-center">
       <div className="w-100" style={{ maxWidth: "700px" }}>
-        <h1 className="fw-bold text-primary display-5 text-center">Mascotas Transfor</h1>
+        <h1 className="fw-bold text-primary display-5 fs-2 text-center">Mascotas Transfor</h1>
         <p className="fs-5 mb-4 text-center">Adopción responsable de animales</p>  
         <div className="ratio ratio-16x9 mb-4">
           <video

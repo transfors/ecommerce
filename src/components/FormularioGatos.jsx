@@ -110,8 +110,8 @@ function FormularioGatos() {
   }
 
   return (
-    <form onSubmit={manejarEnvio} className="mx-auto p-4 rounded-3 w-100 w-md-75 w-lg-50">
-      <h2 className="fw-bold mb-4 text-center text-primary">{modo === "editar" ? 'Editar' : 'Agregar'} Mascota (gato)</h2>
+    <form onSubmit={manejarEnvio} className="mx-auto px-4 rounded-3 w-100 w-md-75 w-lg-50">
+      <h2 className="fw-bold text-center text-primary">{modo === "editar" ? 'Editar' : 'Agregar'} Mascota (gato)</h2>
 
       {modo === "editar" && gatoRecibido && (
         <p className="text-center text-secondary mb-4">
@@ -129,7 +129,7 @@ function FormularioGatos() {
           value={gatos.nombre}
           onChange={manejarCambio}
           disabled={cargando}
-          className={`form-control ${errores.nombre ? "is-invalid" : ""}`}
+          className={`form-control rounded ${errores.nombre ? "is-invalid" : ""}`}
           placeholder="Ingrese el nombre de la mascota (gato)"
         />
         {errores.nombre && <div className="invalid-feedback">{errores.nombre}</div>}
@@ -147,7 +147,7 @@ function FormularioGatos() {
           disabled={cargando}
           placeholder="Ej: 40.000 o 40.000,50"
           inputMode="decimal"
-          className={`form-control ${errores.precio ? "is-invalid" : ""}`}
+          className={`form-control rounded ${errores.precio ? "is-invalid" : ""}`}
         />
         <div className="form-text text-muted">
           Formato argentino: punto para miles, sin decimales.
@@ -166,7 +166,7 @@ function FormularioGatos() {
           onChange={manejarCambio}
           disabled={cargando}
           placeholder="Ej: Pelo semilargo, Pelo corto oriental, etc."
-          className="form-control"
+          className="form-control rounded"
         />
       </div>
 
@@ -181,7 +181,7 @@ function FormularioGatos() {
           onChange={manejarCambio}
           disabled={cargando}
           placeholder="https://i.imgur.com/JriKJW5.png"
-          className="form-control"
+          className="form-control rounded"
         />
       </div>
 
@@ -199,7 +199,7 @@ function FormularioGatos() {
           placeholder="Mínimo 10 caracteres, máximo 200 caracteres"
           className={`form-control ${errores.descripcion ? "is-invalid" : ""}`}
         />
-        <div className={`form-text ${gatos.descripcion.length > 200 ? "text-danger" : "text-muted"}`}>
+        <div className={`form-text rounded ${gatos.descripcion.length > 200 ? "text-danger" : "text-muted"}`}>
           {gatos.descripcion.length}/200 caracteres
         </div>
         {errores.descripcion && <div className="invalid-feedback">{errores.descripcion}</div>}

@@ -28,7 +28,7 @@ function EliminarGatos() {
       navigate('/gatos')
       setTimeout(() => {
         window.location.reload()
-      }, 100)
+      }, 1000)
 
     } catch (error) {
       console.error(error.message)
@@ -50,7 +50,7 @@ function EliminarGatos() {
 
   return (
     <div className="mx-auto p-2 text-center rounded-3 w-100"
-      style={{ maxWidth:"400px"}}>
+      style={{ maxWidth: "400px" }}>
       <h2 className="fw-bold mb-2 text-primary">Eliminar Mascota (gato)</h2>
 
       <div className="mb-3 bg-primary-subtle p-3 rounded-2">
@@ -59,7 +59,7 @@ function EliminarGatos() {
         <div className="mb-3 p-2 rounded bg-light-subtle">
           {gato.imagen && (
             <img className="card-img-top rounded-4 p-2" src={gato.imagen}
-               alt={gato.nombre} />
+              alt={gato.nombre} />
           )}
           <p className="mt-3 my-1"><strong>Nombre:</strong> {gato.nombre}</p>
           <p className="my-1 px-2"><strong>Descripción:</strong> {gato.descripcion}</p>

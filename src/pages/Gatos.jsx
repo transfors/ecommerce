@@ -121,7 +121,7 @@ export default function Gatos() {
                         <button
                             key={index + 1}
                             aria-label={`Ir a la página ${index + 1}`}
-                            className={`btn mx-1 ${paginaActual === index + 1 ? "btn-primary" : "btn-outline-primary"} btn-sm`}
+                            className={`btn mx-1 ${paginaActual === index + 1 ? "btn-primary rounded" : "btn-outline-primary rounded"} btn-sm`}
                             onClick={() => cambiarPagina(index + 1)}
                         >
                             {index + 1}
