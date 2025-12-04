@@ -1,0 +1,60 @@
+{
+  "perros": [
+    {
+      "nombre": "Akita japonés",
+      "descripcion": "descripcion 1",
+      "precio": 0.01,
+      "imagen": "https://raw.githubusercontent.com/transfors/imagenes_proyecto_react/main/imagenes/Akita_japonés.webp",
+      "id": "1"
+    },
+    {
+      "nombre": "Basenji",
+      "descripcion": "descripcion 2",
+      "precio": 0.01,
+      "imagen": "https://raw.githubusercontent.com/transfors/imagenes_proyecto_react/main/imagenes/Basenji.webp",
+      "id": "2"
+    },
+    {
+      "nombre": "Bichón frisé",
+      "descripcion": "descripcion 3",
+      "precio": 0.01,
+      "imagen": "https://raw.githubusercontent.com/transfors/imagenes_proyecto_react/main/imagenes/Bichón_frisé.webp",
+      "id": "3"
+    },
+    {
+      "nombre": "Border collie",
+      "descripcion": "descripcion 4",
+      "precio": 0.01,
+      "imagen": "https://raw.githubusercontent.com/transfors/imagenes_proyecto_react/main/imagenes/Border_collie.webp",
+      "id": "4"
+    },
+    {
+      "nombre": "Boston terrier",
+      "descripcion": "descripcion 5",
+      "precio": 0.01,
+      "imagen": "https://raw.githubusercontent.com/transfors/imagenes_proyecto_react/main/imagenes/Boston_terrier.webp",
+      "id": "5"
+    },
+    {
+      "nombre": "Braco húngaro",
+      "descripcion": "descripcion 6",
+      "precio": 0.01,
+      "imagen": "https://raw.githubusercontent.com/transfors/imagenes_proyecto_react/main/imagenes/Braco_húngaro.webp",
+      "id": "6"
+    },
+    {
+      "nombre": "Bretón",
+      "descripcion": "descripcion 7",
+      "precio": 0.01,
+      "imagen": "https://raw.githubusercontent.com/transfors/imagenes_proyecto_react/main/imagenes/Bretón.webp",
+      "id": "7"
+    },
+    {
+      "nombre": "Buhund noruego",
+      "descripcion": "descripcion 8",
+      "precio": 0.01,
+      "imagen": "https://raw.githubusercontent.com/transfors/imagenes_proyecto_react/main/imagenes/Buhund_noruego.webp",
+      "id": "8"
+    }
+  ]
+}

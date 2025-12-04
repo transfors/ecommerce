@@ -1,0 +1,93 @@
+:root {
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #a3cfff 0%, #ffffff 100%); 
+  justify-content: center;
+  padding-top: 90px; 
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+/* Navbar */
+
+.nav-link-azul {
+  color: #1565c0 !important;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-link-azul:hover {
+  color: #0d47a1 !important; 
+  transform: scale(1.05);
+}
+
+.navbar-brand:hover {
+  color: #0d47a1 !important;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link.active {
+  color: #1565c0 !important;
+  font-weight: bold;
+  border-bottom: 2px solid #1565c0; 
+  background-color: rgba(21, 101, 192, 0.1); 
+}
+
+.nav-item select.active {
+  color: #1565c0 !important;
+  font-weight: bold !important;
+}
+
+.nav-item select.active:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.nav-item select.active option:checked {
+  background-color: rgba(21, 101, 192, 0.1);
+}
+
+.nav-item select.active option:hover {
+  background-color: rgba(21, 101, 192, 0.05);
+}
+
+/* footer */
+
+.footer-link {
+  color: #1565c0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #0d47a1;
+}
+
+
+
+.mascota {
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+  transform-origin: center;
+  max-width: 340px;
+  margin: 0 auto;  
+  display: block; 
+}
+
+.mascota:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
+
+
